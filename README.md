@@ -36,6 +36,5 @@ observador = terra + wgs84.latlon(-13.6, -42.9)
 - Matplotlib
 - NumPy
 
-## Sobre
-
-Projeto de aprendizado, feito por **seu nome aqui**, unindo astronomia, matemática e programação.
+## Sobre o projeto
+Projeto de aprendizado, feito por **Laísa Stefany**, unindo astronomia, matemática e programação.
